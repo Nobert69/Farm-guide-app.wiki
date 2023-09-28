@@ -3,7 +3,7 @@ Project title: Farm guide app. This is a software that will be guiding farmers a
 
 Description of the problem. The app will help to address the problems that farmers faces in their different farming sectors. It will enable farmers to adopt the best control measures to both pests and diseases which will enable them produce high quality products to the relevant customers.
 
-In scope: The app will be function in terms of modules, where each module will be having its own functionality. This will include, Module for Livestock production that will handle all the information about the livestock. The module for Crop production, that will deal with crop details. The module for soil and its maintenance.
+In scope: The app will be function in terms of modules, where each module will be having its own functionality. This will include, Module for Livestock production that will handle all the information about the livestock. The module for Crop production, that will deal with crop details. The module for soil and its maintenance. The module for Marketing that will enable farmers to get  the information about the market trends and other more information that is of high value to them
 
 Risks: The users who are the farmers will need to be position to access a smartphone, or a laptop and internet to access the website.
 
